@@ -1,0 +1,114 @@
+{
+  "name": "Arcavium",
+  "legalName": "Arcavium Natural Stones",
+  "tagline": "A Rare Collection of our Aesthetic and Valuable stones gives an Incredible Unique Miniature",
+  "description": "Arcavium brings the timeless beauty of natural stones to your projects: slate, limestone, sandstone, quartzite, granite, marble, mosaics, pebbles and cobbles, exported worldwide from Markapur, India.",
+  "url": "https://www.arcavium.com",
+  "logo": "/images/brand/logo.png",
+  "logoSquare": "/images/brand/logo-square.png",
+  "ogImage": "/images/brand/og-image.png",
+  "copyright": "© Copyright 2023 by Arcavium natural stones. All Rights Reserved",
+  "contact": {
+    "email": "info@arcavium.com",
+    "phone": "+91 88862 64678",
+    "phoneHref": "+918886264678",
+    "addressLines": [
+      "1-153-e-7, SLCN Colony, Markapur, Prakasam District,",
+      "Andhra Pradesh-523316, INDIA."
+    ]
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/arc_av_ium/",
+      "icon": "/images/icons/instagram.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=100089422921305",
+      "icon": "/images/icons/facebook.png"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/Arcavium07",
+      "icon": "/images/icons/x.png"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/96133194/",
+      "icon": "/images/icons/linkedin.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@Arcavium",
+      "icon": "/images/icons/youtube.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://in.pinterest.com/arcavium/",
+      "icon": "/images/icons/pinterest.png"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About us",
+      "href": "/about-us/"
+    },
+    {
+      "label": "Products",
+      "href": "/products/",
+      "children": [
+        {
+          "label": "Slate Stones",
+          "href": "/products/slate-stones/"
+        },
+        {
+          "label": "Lime Stones",
+          "href": "/products/lime-stones/"
+        },
+        {
+          "label": "Sandstones",
+          "href": "/products/sandstones/"
+        },
+        {
+          "label": "Quartzite",
+          "href": "/products/quartzite/"
+        },
+        {
+          "label": "Granites",
+          "href": "/products/granite/"
+        },
+        {
+          "label": "Marbles",
+          "href": "/products/marble/"
+        },
+        {
+          "label": "Mosaics",
+          "href": "/products/mosaics/"
+        },
+        {
+          "label": "Pebbles",
+          "href": "/products/pebbles/"
+        },
+        {
+          "label": "Cobbles",
+          "href": "/products/cobbles/"
+        }
+      ]
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/"
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact-us/",
+      "cta": true
+    }
+  ],
+  "topNote": "Natural stone, thoughtfully sourced · Since 2023"
+}

@@ -1,0 +1,275 @@
+{
+  "home": {
+    "title": "Arcavium Natural Stones | Indian Natural Stone, Exported Worldwide",
+    "hero": {
+      "eyebrow": "Indian natural stones · Global reach",
+      "text": "At Arcavium, we bring the timeless beauty of natural stones to your projects. Explore our collection of granite, pebble stone, limestone, slate, mosaics, sandstone, quartzite and stone veneer.",
+      "primary": {
+        "label": "Explore our stones",
+        "href": "/products/"
+      },
+      "secondary": {
+        "label": "Our process",
+        "href": "#process"
+      },
+      "indexLabel": "Stone in its element",
+      "slides": [
+        {
+          "image": "/images/home/hero-courtyard.jpg",
+          "alt": "Natural limestone flooring in a bright modern interior",
+          "title": "A rare collection. A lasting impression."
+        },
+        {
+          "image": "/images/home/hero-granite.jpg",
+          "alt": "Granite stone selected for an architectural project",
+          "title": "Granite: nature’s enduring strength."
+        },
+        {
+          "image": "/images/products/cards/lime-stones.jpg",
+          "alt": "Limestone with timeless natural character",
+          "title": "Limestone: carved by time."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Our craft, from source to site",
+      "heading": "The Arcavium process",
+      "text": "Our dedication to excellence begins at the source. We select raw stone for its quality and character, then bring it to life through careful cutting, considered design and precise finishing.",
+      "image": "/images/products/cards/lime-stones.jpg",
+      "imageAlt": "Close detail of carefully finished natural stone",
+      "stampTitle": "From quarry to masterpiece",
+      "stampText": "Skilled craftsmanship meets modern technology. Every piece is checked for durability, detail and finish before it begins its journey to you."
+    },
+    "products": {
+      "eyebrow": "Material with meaning",
+      "heading": "Stone for every story.",
+      "text": "Discover the textures, tones and enduring character of our natural stone collection, selected to bring a sense of permanence to every space.",
+      "items": [
+        {
+          "name": "Granite",
+          "kicker": "Enduring strength",
+          "href": "/products/granite/",
+          "image": "/images/home/hero-granite.jpg"
+        },
+        {
+          "name": "Slate",
+          "kicker": "Naturally expressive",
+          "href": "/products/slate-stones/",
+          "image": "/images/home/cards/slate-stones.jpg"
+        },
+        {
+          "name": "Sandstone",
+          "kicker": "Earth-carved tones",
+          "href": "/products/sandstones/",
+          "image": "/images/products/cards/sandstones.jpg"
+        },
+        {
+          "name": "Limestone",
+          "kicker": "Quiet refinement",
+          "href": "/products/lime-stones/",
+          "image": "/images/products/cards/lime-stones.jpg"
+        },
+        {
+          "name": "Mosaics",
+          "kicker": "Artful arrangement",
+          "href": "/products/mosaics/",
+          "image": "/images/home/cards/mosaics.jpg"
+        },
+        {
+          "name": "Pebble stone",
+          "kicker": "Organic detail",
+          "href": "/products/pebbles/",
+          "image": "/images/products/cards/pebbles.jpg"
+        },
+        {
+          "name": "Quartzite",
+          "kicker": "Subtle brilliance",
+          "href": "/products/quartzite/",
+          "image": "/images/home/cards/quartzite.jpg"
+        },
+        {
+          "name": "Stone veneer",
+          "kicker": "Texture in layers",
+          "href": "/contact-us/",
+          "image": "/images/gallery/g05.jpg"
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "A closer look",
+      "headingLines": [
+        "Natural character.",
+        "Beautifully considered."
+      ],
+      "text": "Images are perhaps the most effective way to convey our message. Pause for a moment and explore the textures and details that make every stone unique.",
+      "items": [
+        {
+          "src": "/images/gallery/black-slate-stone.jpg",
+          "alt": "Black slate stone with layered natural texture",
+          "caption": "Black slate stone"
+        },
+        {
+          "src": "/images/gallery/g03.jpg",
+          "alt": "Hand-finished stone wall detail",
+          "caption": "Stone in detail"
+        },
+        {
+          "src": "/images/gallery/g02.jpg",
+          "alt": "Sculptural stone finish",
+          "caption": "Surface & form"
+        },
+        {
+          "src": "/images/gallery/g05.jpg",
+          "alt": "Natural stone in a contemporary space",
+          "caption": "Stone for living"
+        },
+        {
+          "src": "/images/gallery/g06.jpg",
+          "alt": "Natural stone tile collection",
+          "caption": "Timeless material"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "The Arcavium difference",
+      "heading": "Good stone is only the beginning.",
+      "text": "We bring together thoughtful sourcing, careful craftsmanship and dependable service to make every project feel considered, from first sample to final delivery.",
+      "items": [
+        {
+          "title": "Quality assurance",
+          "text": "Every stone is checked for thickness, texture, dimensions and finish before it leaves us."
+        },
+        {
+          "title": "Design with intention",
+          "text": "Traditional workmanship and fresh ideas create designs that stand the test of time."
+        },
+        {
+          "title": "Made to your vision",
+          "text": "Custom sizing and finishes, from polished and honed to brushed and sandblasted."
+        },
+        {
+          "title": "Here to help",
+          "text": "Our team helps you find the right stone for your space, project and practical needs."
+        },
+        {
+          "title": "Curated portfolio",
+          "text": "Trusted partners across India help us offer variety without compromising standards."
+        },
+        {
+          "title": "Responsible sourcing",
+          "text": "We believe lasting beauty should go hand in hand with ethical, thoughtful practices."
+        },
+        {
+          "title": "Careful delivery",
+          "text": "Export-grade packing and attentive logistics help ensure your stone arrives safely."
+        },
+        {
+          "title": "Partners, not vendors",
+          "text": "We work alongside architects, designers and developers to bring their ideas to life."
+        }
+      ],
+      "closing": "Arcavium Natural Stones — chosen for quality, trusted for excellence, admired for timeless design."
+    },
+    "contact": {
+      "eyebrow": "Let’s make something lasting",
+      "heading": "Tell us about your project.",
+      "text": "Looking for the right stone or have a project in mind? Send us a note. We’d love to help you find a material that feels just right.",
+      "formHeading": "Get in touch with us",
+      "submitLabel": "Send your enquiry"
+    }
+  },
+  "about": {
+    "title": "About Us | Arcavium Natural Stones",
+    "banner": "/images/about/banner.jpg",
+    "heading": "About us",
+    "subheading": "Crafting Elegance in Stone Since 2004:",
+    "images": [
+      "/images/about/craft-1.jpg",
+      "/images/about/craft-2.jpg"
+    ],
+    "body": [
+      "Arcavium Natural Stones is a leading exporter specializing in premium natural stones, including slates, marble, granite, sandstone, limestone, quartz, and mosaics. With a strong focus on quality and customer satisfaction, we serve various industries, including construction, interior design, and large-scale infrastructure projects.",
+      "Our manufacturing facility in Markapur, known for its rich deposits of slate and limestone, gives us direct access to a diverse range of high-quality stones. We carefully select each stone for its unique textures, vibrant colors, and natural beauty. Using advanced cutting, polishing, and tumbling machines, we ensure precise processing to meet clients' specifications. Our offerings include finishes such as polished, honed, brushed, and sandblasted to provide versatility for various designs.",
+      "Arcavium collaborates with trusted factories across South and North India to enhance our product range and maintain consistent quality. We oversee every step of packaging and loading to ensure safe transport and prevent any damage during transit. To optimize logistics and reduce transportation costs, we utilize Chennai Port and Mundra Port as key export hubs. This strategic choice allows us to deliver products efficiently while maintaining our focus on quality.",
+      "At Arcavium, quality is paramount. We ensure each stone meets the highest standards of durability, elegance, and functionality, whether for luxury interiors or large architectural projects. Beyond providing building materials, we view our stones as artistic elements that enhance any space.",
+      "Guided by values of integrity, transparency, and sustainability, we are committed to delivering exceptional products and building long-term relationships with our clients. We strive to help our clients create timeless spaces with confidence, offering personalized solutions and unparalleled quality every step of the way."
+    ],
+    "environment": {
+      "heading": "Environmental Responsibility",
+      "image": "/images/about/environment-bg.jpg",
+      "text": "At Arcavium, we are deeply committed to environmental responsibility. We source our natural stones ethically, ensuring minimal impact on the environment. Our processes prioritize sustainable practices, from energy-efficient manufacturing to reducing waste and promoting recycling. By blending innovation with eco-consciousness, we strive to create beautiful, lasting designs that respect and protect our planet."
+    },
+    "pillars": [
+      {
+        "heading": "Mission",
+        "image": "/images/home/why-bg.jpg",
+        "text": "At the heart of Arcavium is a commitment to quality, innovation, and environmental responsibility. Our mission is to be the premier provider of natural stones globally, delivering not only products but also experiences that elevate spaces."
+      },
+      {
+        "heading": "Values",
+        "image": "/images/about/values-bg.jpg",
+        "text": "At Arcavium Natural Stones, our values are rooted in excellence, authenticity, and integrity. We honor the natural beauty of stone through meticulous craftsmanship and responsible sourcing, ensuring every piece reflects timeless quality and refined elegance. Guided by sustainability and driven by a client-first approach, we build enduring partnerships and create surfaces that define luxury and architectural distinction."
+      }
+    ],
+    "team": {
+      "heading": "Our Team",
+      "image": "/images/about/team.jpg",
+      "text": "Our success reflects the dedication and expertise of our team. Made up of experienced professionals, our team oversees every aspect of our services, from selecting and processing stones to carefully packing and delivering them globally. We are not just a company; we are a group of passionate individuals united by our love for natural stones."
+    },
+    "global": {
+      "heading": "Global Presence",
+      "text": "Arcavium is more than just a local player; we are a global influencer in the natural stone market. As a certified and highly reputable export company, we offer our exquisite products to construction companies around the world. Our strong and lasting relationships with clients globally speak volumes about the trust they place in our expertise."
+    },
+    "eyebrow": "About us",
+    "heroHeading": "Crafting elegance in stone since 2004.",
+    "heroImage": "/images/about/craft-1.jpg",
+    "introEyebrow": "Who we are",
+    "introHeading": "A leading exporter of premium natural stone.",
+    "guidesEyebrow": "What guides us",
+    "guidesHeading": "Quality, innovation and responsibility.",
+    "peopleEyebrow": "Our people"
+  },
+  "products": {
+    "title": "Products | Arcavium Natural Stones",
+    "heading": "Products",
+    "banner": "/images/products/banner.jpg",
+    "eyebrow": "Our collection",
+    "heroHeading": "Stone for every story.",
+    "text": "Discover the textures, tones and enduring character of our natural stone collection, selected to bring a sense of permanence to every space.",
+    "heroImage": "/images/home/cards/slate-stones.jpg"
+  },
+  "gallery": {
+    "title": "Gallery | Arcavium Natural Stones",
+    "heading": "Gallery",
+    "subheading": "Step into the Arcavium Gallery and experience the beauty of nature captured in stone.",
+    "banner": "/images/gallery/banner.jpg",
+    "images": [
+      "/images/gallery/g01.jpg",
+      "/images/gallery/g02.jpg",
+      "/images/gallery/g03.jpg",
+      "/images/gallery/g04.jpg",
+      "/images/gallery/g05.jpg",
+      "/images/gallery/g06.jpg",
+      "/images/gallery/g07.jpg",
+      "/images/gallery/g08.jpg",
+      "/images/gallery/g09.jpg",
+      "/images/gallery/g10.jpg",
+      "/images/gallery/g11.jpg",
+      "/images/gallery/g12.jpg",
+      "/images/gallery/g13.jpg"
+    ],
+    "eyebrow": "A closer look",
+    "heroImage": "/images/gallery/g04.jpg"
+  },
+  "contact": {
+    "title": "Contact Us | Arcavium Natural Stones",
+    "heading": "We'll be in touch soon",
+    "subheading": "Experience the Legacy of Natural Stones",
+    "image": "/images/contact/bg.jpg",
+    "formHeading": "Get in touch with us",
+    "success": "Thanks for submitting!",
+    "eyebrow": "Let’s make something lasting",
+    "text": "Looking for the right stone or have a project in mind? Send us a note. We’d love to help you find a material that feels just right.",
+    "submitLabel": "Send your enquiry"
+  }
+}

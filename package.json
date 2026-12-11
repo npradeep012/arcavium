@@ -1,0 +1,22 @@
+{
+  "name": "arcavium-website",
+  "version": "2.0.0",
+  "description": "Arcavium Natural Stones website - Next.js, exported as a static site for GoDaddy hosting.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/postbuild.js",
+    "preview": "npx --yes serve out -l 4000",
+    "images:fetch": "node scripts/fetch-wix-images.js"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

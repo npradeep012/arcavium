@@ -5,17 +5,40 @@
 .hero::before { position: absolute; inset: 0 0 0 40%; background: radial-gradient(ellipse at 68% 47%, rgba(196,166,130,.2), transparent 54%), linear-gradient(112deg, transparent 10%, rgba(221,211,195,.3)); content: ""; }
 .heroGrid { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(360px, .9fr); align-items: center; gap: clamp(42px, 7vw, 100px); min-height: 490px; }
 .heroMedia { position: relative; min-height: 480px; }
-.heroImage { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .5s ease; }
-.heroImage.active { opacity: 1; }
-.heroMedia::after { position: absolute; inset: 0; border: 1px solid rgba(255,255,255,.55); content: ""; pointer-events: none; }
+.heroMedia .heroTag { bottom: 22px; z-index: 2; overflow: hidden; }
+.heroMedia { overflow: hidden; touch-action: pan-y; container-type: inline-size; }
+.heroImage { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.02); transition: opacity 1.1s ease, transform 1.1s ease; user-select: none; }
+.heroImage.active { opacity: 1; transform: none; }
+/* Slow "Ken Burns" zoom on the visible slide */
+.heroImage.zoom.active { animation: heroZoom 7s ease-out both; }
+@keyframes heroZoom { from { transform: scale(1.1); } to { transform: scale(1); } }
+.heroMedia::after { position: absolute; inset: 0; z-index: 1; border: 1px solid rgba(255,255,255,.55); content: ""; pointer-events: none; }
 .heroContent { padding: 30px 0; }
+.heroTitle { animation: titleIn .7s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes titleIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 .heroContent h1 { max-width: 560px; min-height: 180px; margin: 0 0 23px; color: #304345; font: 500 clamp(44px, 5.3vw, 70px)/1.08 var(--serif); letter-spacing: -.04em; }
 .heroContent p:not(:global(.eyebrow)) { max-width: 510px; color: #626963; font-size: 14px; line-height: 1.9; }
 .heroActions { display: flex; align-items: center; gap: 23px; margin-top: 34px; }
-.heroControls { position: absolute; right: 0; bottom: 12px; display: flex; gap: 8px; }
-.heroControls button { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid var(--line); background: rgba(252,251,248,.65); cursor: pointer; transition: .2s ease; }
-.heroControls button:hover { color: #fff; border-color: var(--green); background: var(--green); }
+/* Arrows sit on the image (bottom-right) so they are always visible, including on phones */
+.heroControls { position: absolute; right: 18px; bottom: 22px; z-index: 2; display: flex; gap: 8px; }
+.heroControls button { display: grid; width: 46px; height: 46px; place-items: center; padding: 0; border: 1px solid rgba(255,255,255,.7); color: var(--ink); background: rgba(252,251,248,.88); cursor: pointer; transition: .2s ease; -webkit-tap-highlight-color: transparent; }
+.heroControls button:hover, .heroControls button:focus-visible { color: #fff; border-color: var(--green); background: var(--green); }
+.heroControls button:active { transform: scale(.94); }
 .heroControls svg { width: 16px; height: 16px; }
+
+/* Progress bar along the bottom of the slide counter */
+.progress { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--sand); transform-origin: left; animation: progress linear both; }
+@keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Slide dots */
+.dots { display: flex; gap: 10px; margin-top: 30px; }
+.dots button { width: 26px; height: 3px; padding: 0; border: 0; background: rgba(32,43,42,.2); cursor: pointer; transition: width .3s ease, background .3s ease; }
+.dots button::before { display: block; height: 22px; margin-top: -10px; content: ""; } /* bigger tap target */
+.dots .dotActive { width: 46px; background: var(--green); }
+
+@media (prefers-reduced-motion: reduce) {
+  .heroImage, .heroTitle { animation: none !important; transition: opacity .2s ease; transform: none; }
+}
 
 .galleryGrid { display: grid; grid-template-columns: 1.25fr .8fr .95fr; grid-template-rows: 245px 245px; gap: 14px; }
 .galleryItem { position: relative; display: block; overflow: hidden; background: #d6d1c7; cursor: zoom-in; }
@@ -40,9 +63,16 @@
   .heroContent { padding: 0 0 27px; }
   .heroContent h1 { max-width: 500px; margin-bottom: 16px; font-size: clamp(41px, 12vw, 60px); }
   .heroActions { margin-top: 25px; }
-  .heroControls { bottom: 0; }
-  .heroControls button { width: 40px; height: 40px; }
+  .heroControls { right: 12px; bottom: 12px; }
+  .heroControls button { width: 42px; height: 42px; }
+  .heroMedia .heroTag { left: 12px; bottom: 12px; padding: 13px 14px; font-size: 10px; }
+  .dots { margin-top: 24px; }
   .galleryGrid { grid-template-columns: 1fr 1fr; grid-template-rows: 290px 180px 180px; gap: 10px; }
   .galleryItem:first-child { grid-column: span 2; grid-row: auto; }
   .galleryCaption { bottom: 13px; left: 13px; font-size: 8px; }
+}
+
+/* Hide the counter's text label when the image is too narrow to fit it beside the arrows */
+@container (max-width: 440px) {
+  .tagLabel { display: none; }
 }
